@@ -1,1 +1,1 @@
-{ "name": "prompt-master", "version": "0.1.1", "author": { "name": "Prompt Master" }, "license": "MIT", "description": "One-click button that rewrites your rough draft into a clearer, stronger prompt before you send it", "types": "./types/index.d.ts" }
+{ "name": "prompt-master", "version": "0.2.0", "author": { "name": "Prompt Master" }, "license": "MIT", "description": "Two one-click buttons that polish or expand your rough draft into a better prompt before you send it", "types": "./types/index.d.ts" }

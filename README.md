@@ -1,12 +1,16 @@
 # Prompt Master
 
-Rewrites the rough prompt in your prompt box into a clearer, more specific one before you send it.
+Rewrites the rough prompt in your prompt box into a better one before you send it. Two buttons sit in the row just above the prompt box:
 
-- Click **✨ Prompt Master** in the row just above the prompt box (or run `/prompt-master`).
-- Your draft is replaced with the improved prompt. Review it, edit if needed, then send.
-- Don't like it? Click **Undo** (or run `/prompt-master-undo`) to get your original draft back.
+- **✨ Polish**: fixes spelling, grammar and wording and puts it in a clear order. Adds nothing you didn't say.
+- **🚀 Expand**: turns it into a thorough, structured prompt, adding sensible good practices (find the root cause, verify the change, summarize what changed).
+- **Undo**: puts your original draft back after either one.
 
-It keeps your intent, names, paths and code as written and doesn't invent requirements.
+Your draft is replaced with the rewrite; review it, edit if needed, then send. Names, paths and code are kept as written.
+
+Typed commands do the same: `/prompt-master polish`, `/prompt-master expand` (or just `/prompt-master`), and `/prompt-master-undo`.
+
+In the desktop app the buttons appear once the session has started, after your first message.
 
 ## Install
 
