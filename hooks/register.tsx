@@ -62,6 +62,12 @@ export const register: Register = on => {
       name: 'prompt-master-undo',
       description: 'Put back the draft from before the last Prompt Master rewrite',
     })
+    // The band can be asked for before an installed mod has loaded, and isn't
+    // asked again until something changes: ask for a redraw now, and twice more
+    // shortly after, so the button shows in a fresh session.
+    $.ui.invalidate('ui.render')
+    $.clock.after(1500, () => $.ui.invalidate('ui.render'))
+    $.clock.after(5000, () => $.ui.invalidate('ui.render'))
     return next(e)
   })
 

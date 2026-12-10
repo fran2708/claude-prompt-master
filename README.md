@@ -10,16 +10,28 @@ It keeps your intent, names, paths and code as written and doesn't invent requir
 
 ## Install
 
-At the prompt of a Claude Code terminal session (replace `<owner>` with the GitHub account that holds this repository):
+In a Claude Code terminal session, add this repository as a marketplace, then install the mod from it:
 
 ```
-/plugin install prompt-master --marketplace <owner>/claude-prompt-master
+/plugin marketplace add fran2708/claude-prompt-master
 ```
 
-Answer `y` to add the marketplace, then pick a scope. From a shell:
+```
+/plugin install prompt-master@claude-prompt-master
+```
+
+It installs for your user, so it loads in every new session on that computer. From a shell:
 
 ```bash
-claude plugin install prompt-master --marketplace <owner>/claude-prompt-master
+claude plugin marketplace add fran2708/claude-prompt-master
 ```
 
-This repository is private, so you need GitHub access to it set up on the computer you install from.
+```bash
+claude plugin install prompt-master@claude-prompt-master
+```
+
+On Claude Code 2.1.275 or later, one line does both: `/plugin install prompt-master --marketplace fran2708/claude-prompt-master`.
+
+To get a newer version: `/plugin marketplace update claude-prompt-master`, then `/reload-plugins`.
+
+This repository is private, so the computer you install from needs GitHub access to it.
