@@ -38,4 +38,3 @@ On Claude Code 2.1.275 or later, one line does both: `/plugin install prompt-mas
 
 To get a newer version: `/plugin marketplace update claude-prompt-master`, then `/reload-plugins`.
 
-This repository is private, so the computer you install from needs GitHub access to it.
